@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather Now</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+    </head>
+    
+    <body>
+        <div class="start">
+         <img class="one" src="assets/images/logo.svg">
+         <div class="units-dropdown">
+            <div class="group">
+            <img src="assets/images/icon-units.svg" style="padding:8px;">
+            <button class="dropbut" type="button" aria-controls="units-menu" aria-expanded="false">Units</button>
+            <img src="assets/images/icon-dropdown.svg" style="padding:8px;">
+            </div>
+            <div class="units-menu" id="units-menu">
+               <button type="button" class="switch-units">Switch to Imperial</button>
+            <fieldset>
+                <legend>Temperature</legend>
+
+                <label class="unit-option">
+                <input type="radio" name="temperature" value="celsius" checked>
+                <span>Celsius (°C)</span> <img src="assets/images/icon-checkmark.svg" alt="">
+                </label>
+
+                <label class="unit-option">
+                <input type="radio" name="temperature" value="fahrenheit">
+                <span>Fahrenheit (°F)</span>  <img src="assets/images/icon-checkmark.svg" alt="">
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Wind Speed</legend>
+
+                <label class="unit-option">
+                <input type="radio" name="speed" value="km/h" checked>
+                <span>km/h</span> <img src="assets/images/icon-checkmark.svg" alt="">
+                </label>
+
+                <label class="unit-option">
+                <input type="radio" name="speed" value="mph">
+                <span>mph</span>  <img src="assets/images/icon-checkmark.svg" alt="">
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Precipitation</legend>
+
+                <label class="unit-option">
+                <input type="radio" name="precipitation" value="mm" checked>
+                <span>Millimeters(mm)</span> <img src="assets/images/icon-checkmark.svg" alt="">
+                </label>
+
+                <label class="unit-option">
+                <input type="radio" name="precipitation" value="in">
+                <span>Inches(in)</span>  <img src="assets/images/icon-checkmark.svg" alt="">
+                </label>
+            </fieldset>
+            </div>
+            
+         </div>
+         
+
+
+
+         
+        </div>
+    </br></br></br></br></br>
+    <h1 class="two"> How's the sky looking today?</h1>
+</br></br>
+    <form class="tff">
+    <div class="tf">
+        <img src="assets/images/icon-search.svg" class="three">
+        <input type="search" placeholder="Search for a place..." class="four">
+    </div>
+    <button class="five" type="submit">Search</button>
+    </form>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <div class="area">
+        <div class="six">
+            <div class="six-a">
+                <p class="six-ap">Berlin,  Germany</p>
+                <p class="six-bp">Tuesday,Aug 5,2025</p>
+            </div>
+            <div class="six-b">
+            <img src="assets/images/icon-sunny.webp">
+            <p class="current-temperature">68°</p>
+            </div>
+        </div>
+        <div class="seven">
+          <div class="hour-head">
+            <p class="seven-p1">Hourly forecast</p>
+            <div class="day-dropdown">
+    <button class="day-trigger" type="button">
+      <span >Tuesday </span>
+      
+      <img src="assets/images/icon-dropdown.svg" alt="">
+    </button>
+    <div class="day-menu">
+      <button class="day-option" type="button">Monday</button>
+      <button class="day-option active" type="button">Tuesday</button>
+      <button class="day-option" type="button">Wednesday</button>
+      <button class="day-option" type="button">Thursday</button>
+      <button class="day-option" type="button">Friday</button>
+      <button class="day-option" type="button">Saturday</button>
+      <button class="day-option" type="button">Sunday</button>
+    </div>
+          </div>
+          </div>
+          <div class="ten">
+        <div class="ten-a">
+            <img src="assets/images/icon-overcast.webp">
+            <p style="font-size:20px">3 PM</p>
+        
+         <div class="ten-a1">
+            <p>68°</p>
+         </div>
+        </div>
+        <div class="ten-b">
+            <img src="assets/images/icon-partly-cloudy.webp">
+            <p style="font-size:20px">4 PM</p>
+        
+         <div class="ten-b1">
+            <p>68°</p>
+         </div>
+        </div>
+        <div class="ten-c">
+            <img src="assets/images/icon-sunny.webp">
+            <p style="font-size:20px">5 PM</p>
+         <div class="ten-c1">
+            <p>68°</p>
+         </div>
+        </div>
+        <div class="ten-d">
+            <img src="assets/images/icon-overcast.webp">
+            <p style="font-size:20px">6 PM</p>
+         <div class="ten-d1">
+            <p>66°</p>
+         </div>
+        </div>
+        <div class="ten-e">
+            <img src="assets/images/icon-snow.webp">
+            <p style="font-size:20px">7 PM</p>
+         <div class="ten-e1">
+            <p>66°</p>
+         </div>
+        </div>
+        <div class="ten-f">
+            <img src="assets/images/icon-fog.webp">
+            <p style="font-size:20px">8 PM</p>
+         <div class="ten-f1">
+            <p>64°</p>
+         </div>
+        </div>
+        <div class="ten-g">
+            <img src="assets/images/icon-snow.webp">
+            <p style="font-size:20px">9 PM</p>
+         <div class="ten-d1">
+            <p>63°</p>
+         </div>
+        </div>
+        <div class="ten-h">
+            <img src="assets/images/icon-overcast.webp">
+            <p style="font-size:20px">10 PM</p>
+         <div class="ten-h1">
+            <p>63°</p>
+         </div>
+        </div>
+        
+        
+        
+    </div>
+    </div>
+    <div class="eight">
+        <div class="eight-a">
+            <p class="a1">Feels like</p>
+            <p class="a2">64°</p>
+        </div>
+        <div class="eight-b">
+            <p class="b1">Humidity</p>
+            <p class="b2">46%</p>
+        </div>
+        <div class="eight-c">
+            <p class="c1">Wind</p>
+            <p class="c2">9 mph</p>
+        </div>
+        <div class="eight-d">
+            <p class="d1">Precipitation</p>
+            <p class="d2">0 in</p>
+        </div>
+    </div>
+    <div class="nine">
+        <h3>Daily Forecast</h3>
+    </br>
+        <div class="nine-grid">
+            <div class="nine-a">
+                <p class="a1">Tue</p>
+                <img src="assets/images/icon-rain.webp">
+                <p class="a2"><span>68°</span>
+                              <span>57°</span>
+                </p>
+            </div>
+            <div class="nine-b">
+                <p class="b1">Wed</p>
+                <img src="assets/images/icon-drizzle.webp">
+                <p class="b2"><span>70°</span>    <span>59°</span>  </p>
+            </div>
+            <div class="nine-c">
+                <p class="c1">Thurs</p>
+                <img src="assets/images/icon-sunny.webp">
+                <p class="c2"><span>75° </span>  <span>57°</span>  </p>
+            </div>
+            <div class="nine-d">
+                <p class="d1">Fri</p>
+                <img src="assets/images/icon-partly-cloudy.webp">
+                <p class="d2"><span>77°</span>   <span>55°</span> </p>
+            </div>
+            <div class="nine-e">
+                <p class="e1">Sat</p>
+                <img src="assets/images/icon-storm.webp">
+                <p class="e2"><span>70°</span>    <span>59°</span></p>
+
+            </div>
+            <div class="nine-f">
+                <p class="f1">Sun</p>
+                <img src="assets/images/icon-snow.webp">
+                <p class="f2"><span>77°</span>    <span>61°</span></p>
+            </div>
+            <div class="nine-g">
+                <p class="g1">Mon</p>
+                <img src="assets/images/icon-fog.webp">
+                <p class="g2"><span>75°</span>  <span>59°</span> </p>
+            </div>
+
+        </div>
+    </div>
+    
+    
+
+    
+
+
+    <script src="resp.js"></script>    
+    </body>
+</html>
